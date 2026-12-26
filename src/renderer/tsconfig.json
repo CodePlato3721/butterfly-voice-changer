@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["es2023", "dom", "dom.iterable"],
+    // The page loads renderer.js as a classic script, so it must not be emitted as a module.
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "legacy",
+    "types": [],
+    "rootDir": "..",
+    "outDir": "../../dist"
+  },
+  "include": ["."],
+  "exclude": []
+}

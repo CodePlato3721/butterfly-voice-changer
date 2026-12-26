@@ -1,0 +1,16 @@
+{
+  "name": "butterfly-voice-changer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Type text, speak it through a virtual microphone in games.",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc && tsc -p src/renderer && node scripts/copy-assets.mjs",
+    "start": "npm run build && electron ."
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "electron": "^45.8.2",
+    "typescript": "^7.1.2"
+  }
+}
